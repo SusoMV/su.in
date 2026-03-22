@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Enhanced Blue-Gray-White palette (HSL) */
+    --background: 210 40% 98%; /* Light blue-tinted white */
+    --foreground: 215 25% 27%; /* Dark blue-gray */
+
+    --card: 0 0% 100%; /* Pure white cards */
+    --card-foreground: 215 25% 27%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    --primary: 212 100% 48%; /* Vibrant blue */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 17% 95%; /* Light blue-gray */
+    --secondary-foreground: 215 25% 27%;
+
+    --muted: 210 25% 92%; /* Subtle blue-gray */
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 212 75% 85%; /* Light blue accent */
+    --accent-foreground: 215 25% 27%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --positive: 142 72% 29%; /* emerald-600 */
+    --negative: 0 84% 60%;
+
+    --border: 212 20% 87%; /* Blue-tinted borders */
+    --input: 212 20% 87%;
+    --ring: 212 100% 48%;
+
+    --radius: 1rem; /* 2xl feel */
+
+    /* Enhanced Sidebar tokens */
+    --sidebar-background: 212 35% 96%; /* Light blue sidebar */
+    --sidebar-foreground: 215 25% 27%;
+    --sidebar-primary: 212 100% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 212 50% 90%; /* Blue accent */
+    --sidebar-accent-foreground: 215 25% 27%;
+    --sidebar-border: 212 30% 85%;
+    --sidebar-ring: 212 100% 48%;
+
+    /* Enhanced extras */
+    --shadow-soft: 0 10px 25px -10px hsl(212 100% 48% / 0.25);
+    --shadow-blue: 0 4px 14px -2px hsl(212 100% 48% / 0.15);
+    --gradient-primary: linear-gradient(135deg, hsl(212 100% 48%), hsl(212 85% 60%));
+    --gradient-subtle: linear-gradient(180deg, hsl(212 35% 96%), hsl(210 40% 98%));
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 204 100% 60%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 210 30% 18%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 30%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 204 100% 60%;
+    --sidebar-background: 240 6% 10%;
+    --sidebar-foreground: 240 5% 96%;
+    --sidebar-primary: 204 100% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 4% 16%;
+    --sidebar-accent-foreground: 240 5% 96%;
+    --sidebar-border: 240 4% 16%;
+    --sidebar-ring: 204 100% 60%;
+
+    --shadow-soft: 0 10px 25px -10px hsl(var(--primary) / 0.35);
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary) / 0.7), hsl(var(--primary) / 0.5));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
